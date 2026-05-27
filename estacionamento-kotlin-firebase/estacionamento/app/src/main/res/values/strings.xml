@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Estacionamento</string>
+    <string name="login">Entrar</string>
+    <string name="cadastro">Cadastrar</string>
+    <string name="logout">Sair</string>
+    <string name="salvar">Salvar</string>
+    <string name="entrada">Registrar Entrada</string>
+    <string name="saida">Registrar Saída</string>
+    <string name="calcular_custo">Calcular Custo</string>
+    <string name="placa">Placa</string>
+    <string name="modelo">Modelo</string>
+    <string name="cor">Cor</string>
+    <string name="email">E-mail</string>
+    <string name="senha">Senha</string>
+    <string name="nome">Nome</string>
+    <string name="telefone">Telefone</string>
+    <string name="vaga">Nº da Vaga</string>
+    <string name="ja_tem_conta">Já tem conta? Entrar</string>
+    <string name="nao_tem_conta">Não tem conta? Cadastrar</string>
+</resources>
